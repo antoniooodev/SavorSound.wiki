@@ -6,4 +6,4 @@ Follow these steps to set up **SoundFood MusicPlayer**:
 2. **Configure the Sound Profiles**.
 3. **Connect to the Restaurant Sound System**.
 
-[Back to Home](index.md) | [Features](features.md) 
+[Back to Home](Home) | [Features](features.md) 
