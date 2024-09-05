@@ -1,5 +1,3 @@
-# Getting Started
-
 Follow these steps to set up **SoundFood MusicPlayer**:
 
 1. **Install the MusicPlayer**.
