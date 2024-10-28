@@ -5,7 +5,7 @@ Welcome to the documentation for **SoundFood MusicPlayer**, the next-generation 
 ## Table of Contents
 
 - [Features](Features)
-- [Getting Started](getting-started.md)
+- [Getting Started](getting-started)
 - [Advanced](advanced.md)
 - [Support](support.md)
 
