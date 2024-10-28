@@ -14,6 +14,7 @@ Before you begin, make sure you have the following installed on your system:
 
 - **Node.js** (required for building Mopidy). You can download and install Node.js from [here](https://nodejs.org/).
 
+- **Mopidy** You can download and install Mopidy from [here](https://mopidy.com/).
 ## Installation Steps
 
 - *Clone the repository*
