@@ -1,6 +1,6 @@
 ## Before you log an issue
 
-Is the issue isolated to SoundFood? For any issues with Mopidy configuration or the Mopidy server, log an issue on the [Mopidy repository](https://github.com/mopidy/mopidy) instead. Or for [Iris] (https://github.com/jaedb/Iris/issues/new).
+Is the issue isolated to SoundFood? For any issues with Mopidy configuration or the Mopidy server, log an issue on the [Mopidy repository](https://github.com/mopidy/mopidy) instead. Or for [Iris](https://github.com/jaedb/Iris/issues/new).
 
 Check the current issues to make sure the issue you're experiencing is not already documented. It is also worth looking at closed issues to see if it has been recently addressed (make use of the search functionality!).
 
