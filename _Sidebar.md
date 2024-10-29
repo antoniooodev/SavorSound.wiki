@@ -6,7 +6,7 @@ Welcome to the documentation for **SoundFood MusicPlayer**, the next-generation 
 
 - [Features](Features)
 - [Getting Started](getting-started)
-- [Advanced](advanced.md)
+- [Advanced](Advanced)
 - [Support](Support)
 
 Learn more about how SoundFood enhances restaurant experiences through personalized soundscapes.
